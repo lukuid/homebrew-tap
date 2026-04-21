@@ -1,0 +1,7 @@
+# macOS Finder metadata
+.DS_Store
+
+# Common editor swap/backup noise
+*.swp
+*.swo
+*~
